@@ -21,3 +21,21 @@ print("Nouns: ", nouns)
 
 print(tree)
 tree.pretty_print()
+
+
+
+
+
+
+
+
+"""
+
+Words: 7
+Nouns: ['boy', 'ball']
+(S
+  (NP The/DT little/JJ boy/NN)
+  bought/VBD
+  (NP a/DT red/JJ ball/NN))
+  
+  """

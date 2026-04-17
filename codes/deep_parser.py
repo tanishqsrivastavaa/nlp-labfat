@@ -33,4 +33,19 @@ for tree in parser.parse(tokens):
     print(tree)
     tree.pretty_print()
 
-    
+
+
+
+
+
+
+
+
+
+
+"""
+Words: 4
+Verbs: ['sees']
+(S (NP (NNP John)) (VP (VBZ sees) (NP (DT a) (NN dog))))
+
+"""
